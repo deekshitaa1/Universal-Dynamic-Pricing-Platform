@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# Virtual environment
+venv/
+.env
+
+# Generated datasets
+data/raw/
+data/processed/
+
+# Trained models
+models/
+
+# OS
+.DS_Store
+Thumbs.db
